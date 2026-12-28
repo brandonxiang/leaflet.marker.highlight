@@ -21,7 +21,8 @@ npm install leaflet.marker.highlight --save
 在鼠标移动到marker上时显示。在初始化时，可以针对某个该marker设置`highlight`的属性。
 
 ```
-var marker1 = L.marker([51.5, -0.09], {highlight: 'temporary'}).addTo(map);
+// 可选的 highlightColor 同时设置当前标记的临时和永久高亮颜色。
+var marker1 = L.marker([51.5, -0.09], {highlight: 'temporary', highlightColor: '#e54'}).addTo(map);
 ```
 
 #### 使用方法
