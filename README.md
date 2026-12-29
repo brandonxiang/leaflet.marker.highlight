@@ -1,5 +1,10 @@
 # leaflet.marker.highlight
 
+> **Migrated to [wgis-kit](https://github.com/brandonxiang/wgis-kit).**
+>
+> This plugin is now maintained in [`packages/leaflet-marker-highlight`](https://github.com/brandonxiang/wgis-kit/tree/master/packages/leaflet-marker-highlight).
+> Please submit new issues and pull requests to [wgis-kit](https://github.com/brandonxiang/wgis-kit). The npm package name remains `leaflet.marker.highlight`.
+
 Highlight effects for L.marker.
 
 ## Demo

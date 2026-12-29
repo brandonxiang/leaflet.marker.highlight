@@ -1,5 +1,10 @@
 # Leaflet 笔记八：marker高亮显示
 
+> **已迁移至 [wgis-kit](https://github.com/brandonxiang/wgis-kit)。**
+>
+> 本插件的源码、示例和后续维护已迁移至 [`packages/leaflet-marker-highlight`](https://github.com/brandonxiang/wgis-kit/tree/master/packages/leaflet-marker-highlight)。
+> 请在 [wgis-kit](https://github.com/brandonxiang/wgis-kit) 提交新的 Issue 和 Pull Request，npm 包名仍为 `leaflet.marker.highlight`。
+
 这个plugin主要是为了方便实现marker的高亮显示。
 
 ## 安装
