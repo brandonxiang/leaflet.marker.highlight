@@ -6,6 +6,10 @@ L.Marker.include({
 
         this._light = L.DivIcon.prototype.createIcon();
         var light = this._light;
+        if (this.options.highlightColor) {
+            light.style.setProperty('--color-permanent', this.options.highlightColor);
+            light.style.setProperty('--color-temporary', this.options.highlightColor);
+        }
         L.DomUtil.addClass(light, "light");
         L.DomUtil.create('span', 'glow', light);
         L.DomUtil.create('span', 'flare', light);
